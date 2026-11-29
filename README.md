@@ -108,6 +108,8 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [CravingCrates/AnkiCollab-Plugin ![GitHub stars](https://img.shields.io/github/stars/CravingCrates/AnkiCollab-Plugin.svg)](https://github.com/CravingCrates/AnkiCollab-Plugin) - The AnkiCollab-Plugin enables users to create and share Anki flashcard decks collaboratively, streamlining the card creation process and allowing for professional revisions to improve deck quality.
 
+* [cchabanois/notosaurus ![GitHub stars](https://img.shields.io/github/stars/cchabanois/notosaurus.svg)](https://github.com/cchabanois/notosaurus) - Photograph a school lesson and get Anki cards in seconds: vocabulary with audio, cloze, image occlusion on the photo, exact figures drawn with Typst. Desktop add-on (your own AI key) and Android app.
+
 ## Tools
 
 ### Browser extensions
