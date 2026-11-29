@@ -201,3 +201,5 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+
+* [Palingo](https://palingo.pro/en/) - Bilingual reading and listening suite for webpages, PDFs, EPUBs, podcasts, and YouTube/TED videos that lets language learners look up words in context and export saved vocabulary with source sentences directly to Anki.
