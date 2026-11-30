@@ -201,3 +201,5 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [Gistr](https://gistr.so) - An AI notebook that generates flashcards and quizzes with spaced repetition from saved videos, articles, PDFs and podcasts.
+
