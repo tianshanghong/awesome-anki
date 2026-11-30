@@ -117,6 +117,8 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [corollari/ankiTab ![GitHub stars](https://img.shields.io/github/stars/corollari/ankiTab.svg)](https://github.com/corollari/ankiTab) - Browser extension (Chrome, Firefox) that replaces the new tab page with Anki flashcards.
 
+* [GlenKit/ankimate ![GitHub stars](https://img.shields.io/github/stars/GlenKit/ankimate.svg)](https://github.com/GlenKit/ankimate) - Browser extension (Chrome, Edge) that turns web pages, YouTube videos and PDFs into Anki flash cards with AI, and writes cards straight into a deck via AnkiConnect.
+
 ### Command-line tools
 
 * [jamhed/anki ![GitHub stars](https://img.shields.io/github/stars/jamhed/anki.svg)](https://github.com/jamhed/anki) - These tools allow to use Google Translate service in command-line to translate words, and to retrieve Google Translate phrase books as a JSON list.
