@@ -201,3 +201,4 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [Deckpress](https://deckpress.app/) - Turns a text PDF (lecture notes, a textbook chapter, a paper) into one-idea flashcards in the language of the PDF, with a .txt export that Anki imports with the deck name and note type already set.
