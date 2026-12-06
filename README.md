@@ -201,3 +201,4 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [ankinote ![GitHub stars](https://img.shields.io/github/stars/ankinote-ai/ankinote.svg)](https://github.com/ankinote-ai/ankinote) - Turns a word, sentence or STEM problem into a finished Anki card (AI text, picture, audio) with a web UI and a CLI an agent can drive. Adds cards to Anki Desktop through AnkiConnect, or runs headless and syncs to AnkiWeb. MIT, bring your own key.
