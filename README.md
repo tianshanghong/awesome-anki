@@ -48,6 +48,8 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [axelboc/anki-ultimate-geography ![GitHub stars](https://img.shields.io/github/stars/axelboc/anki-ultimate-geography.svg)](https://github.com/axelboc/anki-ultimate-geography) - Geography flashcard deck having different sovereign states, overseas territories and dependent areas, oceans, seas, and continents.
 
+* [motoba-app/hsk-anki-decks ![GitHub stars](https://img.shields.io/github/stars/motoba-app/hsk-anki-decks.svg)](https://github.com/motoba-app/hsk-anki-decks) - Free HSK 1-3 decks for the New HSK 3.0 (2025) Chinese word list, with pinyin, example sentences, audio and illustrations.
+
 * [English Irregular verbs](https://ankiweb.net/shared/info/110667962) - A deck containing more than 170 english irregular verbs, the resource comes with audio, images and phrases as example.
 
 * [Effective learning: Twenty rules of formulating knowledge](https://ankiweb.net/shared/info/1039979733) - The speed of learning will depend on the way you formulate the material. The same material can be learned many times faster if well formulated! The rules are listed in the order of importance.
