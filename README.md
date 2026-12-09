@@ -201,3 +201,5 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [Anki deck converter](https://lexpad.app/tools/anki-deck-converter) - Opens an `.apkg` or `.colpkg` in the browser (including Anki 2.1.50+ zstd exports) and saves the notes as CSV or Excel, as tab-separated text for Quizlet, or as a printable page. Nothing is uploaded; no account.
+
