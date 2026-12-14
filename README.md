@@ -201,3 +201,5 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [Word Atlas / Ciguang ![GitHub stars](https://img.shields.io/github/stars/designfuchen/word-atlas.svg)](https://github.com/designfuchen/word-atlas) - Free open-source visual IELTS vocabulary web app & CC BY 4.0 dataset (7,298 illustrated words, UK/US audio, FSRS-6 via `ts-fsrs`) with an ad-free native iOS companion app in 5 languages.
+
