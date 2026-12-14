@@ -181,6 +181,8 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [ikkz/anki-template ![GitHub stars](https://img.shields.io/github/stars/ikkz/anki-template.svg)](https://github.com/ikkz/anki-template) - Collection of customizable Anki templates designed for enhanced learning, featuring GPT integration, larger question text, dark/light modes, countdown motivation, and support for multiple-choice, true/false, and basic Q&A formats.
 
+* [shadowsub-app/anki-shadowing-template ![GitHub stars](https://img.shields.io/github/stars/shadowsub-app/anki-shadowing-template.svg)](https://github.com/shadowsub-app/anki-shadowing-template) - A shadowing note type for language learners: hear a sentence and say it back, or read it and say it aloud. Light and dark themes, and Anki's own text-to-speech when a card has no audio.
+
 ## Websites
 
 * [LaoHuang.net](http://www.laohuang.net/) - A personal blog introducing author's self-developed anki tools. (_Simplified Chinese_)
