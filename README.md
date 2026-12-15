@@ -201,3 +201,5 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [Tomo](https://tomo.cards) - A browser flashcard app that imports and exports Anki `.apkg` and `.colpkg` files with review history, schedules with FSRS, and can turn any deck into a live quiz game with friends.
+
