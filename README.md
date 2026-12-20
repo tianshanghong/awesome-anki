@@ -108,6 +108,8 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [CravingCrates/AnkiCollab-Plugin ![GitHub stars](https://img.shields.io/github/stars/CravingCrates/AnkiCollab-Plugin.svg)](https://github.com/CravingCrates/AnkiCollab-Plugin) - The AnkiCollab-Plugin enables users to create and share Anki flashcard decks collaboratively, streamlining the card creation process and allowing for professional revisions to improve deck quality.
 
+* [ACs-del/stepscorecalc-toolkit ![GitHub stars](https://img.shields.io/github/stars/ACs-del/stepscorecalc-toolkit.svg)](https://github.com/ACs-del/stepscorecalc-toolkit) - Lightweight MIT-licensed Anki 23.10+/24+ exam countdown and daily card pacing add-on for USMLE/NBME students, paired with open NRMP 2024 and lab-value CSV datasets.
+
 ## Tools
 
 ### Browser extensions
