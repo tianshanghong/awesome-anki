@@ -108,6 +108,8 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [CravingCrates/AnkiCollab-Plugin ![GitHub stars](https://img.shields.io/github/stars/CravingCrates/AnkiCollab-Plugin.svg)](https://github.com/CravingCrates/AnkiCollab-Plugin) - The AnkiCollab-Plugin enables users to create and share Anki flashcard decks collaboratively, streamlining the card creation process and allowing for professional revisions to improve deck quality.
 
+* [NayanChauveau/engrami ![GitHub stars](https://img.shields.io/github/stars/NayanChauveau/engrami.svg)](https://github.com/NayanChauveau/engrami) - Shared decks that update in Anki note by note: a deck is a Git repository, and each new version reaches its followers' collections with their review history kept. Free and open source, with a deck catalogue at [engrami.app](https://engrami.app).
+
 ## Tools
 
 ### Browser extensions
