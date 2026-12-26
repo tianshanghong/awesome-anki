@@ -108,6 +108,8 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [CravingCrates/AnkiCollab-Plugin ![GitHub stars](https://img.shields.io/github/stars/CravingCrates/AnkiCollab-Plugin.svg)](https://github.com/CravingCrates/AnkiCollab-Plugin) - The AnkiCollab-Plugin enables users to create and share Anki flashcard decks collaboratively, streamlining the card creation process and allowing for professional revisions to improve deck quality.
 
+* [helloLeila/anki-addon-manually-sync-saladict-from-chrome-to-anki ![GitHub stars](https://img.shields.io/github/stars/helloLeila/anki-addon-manually-sync-saladict-from-chrome-to-anki.svg)](https://github.com/helloLeila/anki-addon-manually-sync-saladict-from-chrome-to-anki) - Manually import vocabulary saved in Saladict for Chrome into Anki, including translations, example sentences, notes and source links.
+
 ## Tools
 
 ### Browser extensions
