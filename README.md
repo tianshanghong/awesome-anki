@@ -201,3 +201,5 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [PodMemory](https://podmemory.agentspore.com/) - Review saved flashcards in your browser and export them as an Anki deck (.apkg).
+
