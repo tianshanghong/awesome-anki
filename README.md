@@ -120,7 +120,7 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 ### Desktop apps
 
-* [thecopybookhare-cmd/lingua-miner ![GitHub stars](https://img.shields.io/github/stars/thecopybookhare-cmd/lingua-miner.svg)](https://github.com/thecopybookhare-cmd/lingua-miner) - LinguaMiner: watch video with word-by-word clickable subtitles, click an unknown word and get an Anki card with the sentence audio, an animated clip of the moment, the translation and the word's frequency. Twelve languages, sends cards via AnkiConnect, and runs entirely offline (local Whisper, neural translation and TTS). Also reads epubs.
+* [thecopybookhare-cmd/lingua-miner ![GitHub stars](https://img.shields.io/github/stars/thecopybookhare-cmd/lingua-miner.svg)](https://github.com/thecopybookhare-cmd/lingua-miner) - LinguaMiner: watch a video with clickable subtitles, click a word and get an Anki card with the scene, the speaker's voice and the translation. Works with your own files and, with its Chrome extension, over Netflix and most web players. Thirteen languages, runs on your own computer, sends the cards through AnkiConnect. Also reads epubs.
 
 ### Command-line tools
 
