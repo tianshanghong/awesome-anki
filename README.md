@@ -201,3 +201,4 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [PaperToEPUB](https://papertoepub.com/academic-pdf-to-anki-flashcards) - Visually parses 2-column academic and arXiv PDFs into native MathJax .apkg Anki decks with Night Mode CSS (5 pages free, one-time credit packs).
