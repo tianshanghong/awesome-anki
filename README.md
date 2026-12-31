@@ -189,7 +189,7 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [Anki Scripting for Non-Programmers](https://www.juliensobczak.com/write/2020/12/26/anki-scripting-for-non-programmers.html) - A guide to use the Anki internal API to automate the creation of your flashcards.
 
-* [Notion to Anki ![GitHub stars](https://img.shields.io/github/stars/alemayhu/notion-to-anki.svg)](https://notion2anki.alemayhu.com/) - A website that let's you go from Notion toggle list to Anki flashcards easily!
+* [2anki.net ![GitHub stars](https://img.shields.io/github/stars/2anki/2anki.net.svg)](https://2anki.net) - Turns Notion pages, documents, web pages and photos of notes into Anki flashcard decks (`.apkg`). Formerly Notion to Anki.
 
 * [Power up Anki with Emacs, Org mode, anki-editor and more](https://yiufung.net/post/anki-org/) - A detailed blog introducing how to quickly add/edit Anki cards with the powerful Emacs editor.
 
