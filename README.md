@@ -201,3 +201,4 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [MedAnkiGen](https://medankigen.com) - MedAnkiGen creates high-quality medical flashcards from PDF, presentations, and lecture transcripts, helping medical students optimize their study process.
 
+* [Hearline Subtitle to Anki Converter](https://hearlineapp.com/en/subtitle-tool) - Free 100% in-browser, zero-upload SRT/WebVTT bilingual subtitle merger and converter exporting ready-to-import Anki `.tsv` flashcards (`#separator:tab` + `#tags column:4`). Prompts & templates in [yuyaspeci/bilingual-subtitle-immersion-coach](https://github.com/yuyaspeci/bilingual-subtitle-immersion-coach).
