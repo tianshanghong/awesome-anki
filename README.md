@@ -54,6 +54,8 @@ A curated list of awesome [Anki](https://github.com/dae/anki) add-ons, decks and
 
 * [Mark Nagelberg](http://www.marknagelberg.com/anki/anki_webpage_loaded.html) - Data Science decks with personal notes from books, online courses and blog posts.
 
+* [designfuchen/word-atlas ![GitHub stars](https://img.shields.io/github/stars/designfuchen/word-atlas.svg)](https://github.com/designfuchen/word-atlas) - Open-source (MIT + CC BY 4.0) illustrated English vocabulary dataset of 7,298 CEFR B1–C2 words with 7,298 custom scene illustrations and 14,596 UK & US voiced example sentences, plus a free web explorer and FSRS-6 spaced repetition support.
+
 ## Add-ons
 
 * [AwesomeTTS/awesometts-anki-addon ![GitHub stars](https://img.shields.io/github/stars/AwesomeTTS/awesometts-anki-addon.svg)](https://github.com/AwesomeTTS/awesometts-anki-addon) - AwesomeTTS makes it easy for language-learners and other students to add speech to their personal Anki card decks.
